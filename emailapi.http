@@ -1,0 +1,6 @@
+@emailapi_HostAddress = http://localhost:5087
+
+GET {{emailapi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
